@@ -49,7 +49,4 @@ More demos on [YouTube](https://www.youtube.com/@FirasRidene/playlists), everyth
   <img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=RideneFiras&hide=jupyter%20notebook&theme=transparent&hide_border=true&layout=compact&title_color=2553C4&text_color=8b949e" alt="Top languages">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RideneFiras/RideneFiras/output/snake-dark.svg">
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/RideneFiras/RideneFiras/output/snake-light.svg">
-</picture>
+
